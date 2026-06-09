@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boki Travel | Travel Palembang Lampung Jambi Martapura Lubuk Linggau</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    background:linear-gradient(135deg,#0057ff,#ff8c00);
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#ffb300;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#ff9800;
+}
+
+.hero p{
+    font-size:18px;
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:50px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.routes{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#141414;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #222;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#ff9800;
+}
+
+.card h3{
+    color:#ff9800;
+    margin-bottom:10px;
+}
+
+.features{
+    padding:80px 0;
+    background:#111;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    text-align:center;
+    padding:30px;
+    background:#1a1a1a;
+    border-radius:15px;
+}
+
+.feature i{
+    font-size:45px;
+}
+
+.feature h3{
+    margin:15px 0;
+    color:#ff9800;
+}
+
+.booking{
+    padding:80px 0;
+}
+
+.booking-box{
+    background:linear-gradient(135deg,#0057ff,#ff8c00);
+    border-radius:20px;
+    padding:50px;
+    text-align:center;
+}
+
+.booking-box h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.booking-box p{
+    margin-bottom:25px;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+.whatsapp-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:65px;
+    height:65px;
+    background:#25D366;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:32px;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+.menu{
+    display:none;
+}
+
+.section-title{
+    font-size:30px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Boki <span>Travel</span></div>
+
+<div class="menu">
+<a href="#home">Home</a>
+<a href="#rute">Rute</a>
+<a href="#layanan">Layanan</a>
+<a href="#booking">Booking</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<h1>Travel Nyaman & Aman Bersama <span>Boki Travel</span></h1>
+
+<p>
+Melayani perjalanan Palembang - Lampung,
+Palembang - Jambi,
+Palembang - Martapura,
+Palembang - Lubuk Linggau.
+</p>
+
+<a class="btn"
+href="https://wa.me/6288287035178?text=Halo%20Boki%20Travel,%20saya%20ingin%20booking%20perjalanan."
+target="_blank">
+📱 Booking Sekarang
+</a>
+</div>
+</div>
+</section>
+
+<section class="routes" id="rute">
+<div class="container">
+
+<h2 class="section-title">Rute Perjalanan</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Palembang - Lampung</h3>
+<p>Perjalanan nyaman dengan armada bersih dan driver profesional.</p>
+</div>
+
+<div class="card">
+<h3>Palembang - Jambi</h3>
+<p>Layanan travel harian dengan jadwal teratur.</p>
+</div>
+
+<div class="card">
+<h3>Palembang - Martapura</h3>
+<p>Penjemputan dan pengantaran tepat waktu.</p>
+</div>
+
+<div class="card">
+<h3>Palembang - Lubuk Linggau</h3>
+<p>Perjalanan aman dan nyaman setiap hari.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="features" id="layanan">
+<div class="container">
+
+<h2 class="section-title">Kenapa Memilih Kami?</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>🚗 Armada Nyaman</h3>
+<p>Mobil bersih, nyaman, dan terawat.</p>
+</div>
+
+<div class="feature">
+<h3>👨‍✈️ Driver Berpengalaman</h3>
+<p>Driver profesional dan ramah.</p>
+</div>
+
+<div class="feature">
+<h3>❄️ AC Dingin</h3>
+<p>Perjalanan lebih nyaman sepanjang perjalanan.</p>
+</div>
+
+<div class="feature">
+<h3>⏰ Berangkat Setiap Hari</h3>
+<p>Jadwal rutin dan tepat waktu.</p>
+</div>
+
+<div class="feature">
+<h3>📦 Jasa Titip</h3>
+<p>Melayani pengiriman barang antar kota.</p>
+</div>
+
+<div class="feature">
+<h3>📋 Terima Carteran</h3>
+<p>Melayani sewa mobil dan perjalanan khusus.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="booking" id="booking">
+<div class="container">
+
+<div class="booking-box">
+
+<h2>Pesan Sekarang</h2>
+
+<p>
+Hubungi kami melalui WhatsApp untuk booking kursi,
+carter mobil, atau jasa titip barang.
+</p>
+
+<a class="btn"
+href="https://wa.me/6288287035178?text=Halo%20Boki%20Travel,%20saya%20ingin%20booking."
+target="_blank">
+WhatsApp: 088287035178
+</a>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Boki Travel - Semua Hak Dilindungi</p>
+</footer>
+
+<a class="whatsapp-float"
+href="https://wa.me/6288287035178"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
